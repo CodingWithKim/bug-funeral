@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+graves.json
+graves.json.bak
